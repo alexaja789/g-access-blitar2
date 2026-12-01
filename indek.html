@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G-Access Blitar | Internet Stabil & Terjangkau</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#f8fafc;color:#1e293b;padding-bottom:20px}
+.topbar{background:#0f2a4a;color:#fff;padding:8px 20px;font-size:12px;display:flex;justify-content:space-between}
+header{background:#fff;position:sticky;top:0;z-index:99;box-shadow:0 2px 10px rgba(0,0,0,.08);display:flex;justify-content:space-between;align-items:center;padding:14px 20px;gap:12px}
+.logo{font-weight:900;font-size:22px;color:#0f2a4a;white-space:nowrap;flex-shrink:0}.logo span{color:#0a7a2e}
+nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}nav a{cursor:pointer;text-decoration:none;color:#334155;font-weight:600;font-size:14px;padding:8px 10px;border-radius:8px;white-space:nowrap}nav a.active,nav a:hover{background:#f0fdf4;color:#0a7a2e}
+.btn{background:#0a7a2e;color:#fff!important;padding:10px 18px!important;border-radius:8px}
+.page{display:none;max-width:1100px;margin:auto;padding:30px 20px}.page.active{display:block}
+.hero{background:linear-gradient(135deg,#0f2a4a,#0a7a2e);color:#fff;border-radius:20px;padding:40px 28px;display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.hero h1{font-size:32px;line-height:1.2}.hero p{opacity:.9;margin:14px 0}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:18px}
+.price{border:2px solid #0a7a2e}.price b{font-size:28px;color:#0a7a2e}
+input,textarea,select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;margin-top:8px}
+.btn2{background:#16a34a;color:#fff;border:none;padding:14px;border-radius:10px;font-weight:800;width:100%;cursor:pointer;margin-top:12px}
+footer{background:#0f2a4a;color:#cbd5e1;padding:30px 20px;margin-top:30px;text-align:center;font-size:13px}
+footer a{color:#fff;cursor:pointer}
+.badge{background:#dcfce7;color:#166534;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:700}
+.step{display:flex;gap:12px;align-items:center;margin-top:12px}.num{background:#0a7a2e;color:#fff;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0}
+.wa-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 4px 15px rgba(0,0,0,.3);z-index:999}
+.wa-float span{position:absolute;right:70px;background:#fff;color:#111;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:700;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+@media(max-width:600px){.topbar{display:none}header{flex-direction:column;align-items:flex-start}nav{justify-content:flex-start}nav a{font-size:12px;padding:6px}.hero h1{font-size:26px}.wa-float span{display:none}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>Blitar, Jawa Timur - Melayani Seluruh Kota Blitar</span><span>WA: 0838-4696-8884 | 08.00 - 21.00 WIB</span></div>
+<header><div class="logo">G-<span>ACCESS</span> <small style="font-size:11px;color:#64748b">BLITAR</small></div>
+<nav>
+<a onclick="show('home')" id="m-home" class="active">Beranda</a>
+<a onclick="show('profil')" id="m-profil">Profil</a>
+<a onclick="show('layanan')" id="m-layanan">Layanan</a>
+<a onclick="show('harga')" id="m-harga">Harga Paket</a>
+<a onclick="show('daftar')" id="m-daftar">Cara Daftar</a>
+<a onclick="show('kontak')" id="m-kontak" class="btn">Daftar Sekarang</a>
+</nav></header>
+
+<div id="home" class="page active">
+<div class="hero"><div style="flex:1"><span class="badge" style="background:#fff;color:#0a7a2e">TERPERCAYA - INTERNET STABIL - TANPA LEMOT</span><h1>Internet Stabil & Terjangkau<br>Untuk Rumah & Usaha di Blitar</h1><p>Mulai Rp 100rb / bulan. Cocok untuk belajar online, WFH, nonton, gaming, dan usaha kos / warung. Pemasangan cepat, teknisi datang ke lokasi.</p><button onclick="show('harga')" style="background:#fff;color:#0a7a2e;border:none;padding:12px 20px;border-radius:10px;font-weight:800;cursor:pointer">Lihat Harga Paket</button> <button onclick="show('daftar')" style="background:transparent;border:1px solid #fff;color:#fff;padding:12px 20px;border-radius:10px;cursor:pointer;margin-left:8px">Cara Daftar</button></div><div class="card" style="color:#1e293b;min-width:260px"><b>4.9 / 5.0 dari 120+ Pelanggan</b><p style="font-size:13px;margin:10px 0">Internetnya stabil, kalau ada gangguan langsung dibantu. Pelayanannya ramah.<br><b>- Bu Sari, Pelanggan di Kepanjenkidul</b></p><hr><p style="font-size:13px;margin-top:10px">Gratis Survei & Cek Lokasi<br>Teknisi Siaga 08.00 - 21.00<br>Tanpa Biaya Tersembunyi</p></div></div>
+<div class="grid"><div class="card"><h3>Untuk Pelajar</h3><p>Belajar online, Zoom, dan tugas lancar tanpa buffering.</p></div><div class="card"><h3>Untuk Keluarga</h3><p>Nonton YouTube, Netflix, dan WFH bareng sekeluarga tetap stabil.</p></div><div class="card"><h3>Untuk Kos & Warung</h3><p>Internet kencang untuk banyak pengguna sekaligus. Usaha makin lancar.</p></div></div>
+</div>
+
+<div id="profil" class="page"><h1>Profil Perusahaan</h1><p style="margin:12px 0;color:#475569">G-Access Blitar adalah penyedia layanan internet lokal yang berfokus melayani masyarakat Kota dan Kabupaten Blitar. Kami hadir dengan jaringan yang stabil, harga jujur, dan pelayanan yang cepat.</p><div class="grid"><div class="card"><h3>Visi</h3><p>Menjadi penyedia internet lokal No.1 yang paling dipercaya di Blitar.</p></div><div class="card"><h3>Misi</h3><p>1. Internet stabil dengan harga terjangkau<br>2. Respon gangguan cepat, teknisi datang ke lokasi<br>3. Pelayanan ramah dan transparan</p></div><div class="card"><h3>Kenapa Kami?</h3><p>Tim lokal Blitar<br>Pemasangan 1-2 hari<br>Support WA langsung, bukan robot</p></div></div></div>
+
+<div id="layanan" class="page"><h1>Layanan Kami</h1><div class="grid"><div class="card"><h3>1. Internet Rumah</h3><p>Paket Pelajar dan Keluarga untuk kebutuhan harian.</p></div><div class="card"><h3>2. Internet Usaha</h3><p>Paket Kos, Warung, Toko, dan Kantor. Koneksi stabil untuk banyak user.</p></div><div class="card"><h3>3. Pemasangan & Instalasi</h3><p>Survei lokasi gratis, pemasangan rapi oleh teknisi berpengalaman.</p></div><div class="card"><h3>4. Maintenance & Support</h3><p>Jika internet bermasalah, teknisi kami siap bantu 08.00 - 21.00 WIB.</p></div></div></div>
+
+<div id="harga" class="page"><h1>Daftar Harga Paket</h1><p>Harga transparan. Tanpa biaya tersembunyi. Gratis survei lokasi.</p><div class="grid"><div class="card"><h3>PAKET PELAJAR</h3><b style="font-size:26px">Rp 100rb / bln</b><p>Kecepatan 25 Mbps<br>Cocok untuk 1-3 Perangkat<br>Belajar Online & Tugas<br>Streaming Lancar</p><button class="btn2" onclick="daftar2('Paket Pelajar - 100rb / 25 Mbps')">Pilih Paket Ini</button></div><div class="card price"><span class="badge">PALING LARIS</span><h3>PAKET KELUARGA</h3><b>Rp 110rb / bln</b><p>Kecepatan 35 Mbps<br>Cocok untuk 3-6 Perangkat<br>Nonton, WFH & Gaming<br>Lebih Stabil</p><button class="btn2" onclick="daftar2('Paket Keluarga - 110rb / 35 Mbps')">Pilih Paket Ini</button></div><div class="card"><h3>PAKET KOS / WARUNG</h3><b style="font-size:26px">Rp 150rb / bln</b><p>Kecepatan Hingga 70 Mbps<br>Cocok untuk Banyak Pengguna<br>Usaha & Kos-kosan<br>Prioritas Support</p><button class="btn2" onclick="daftar2('Paket Kos / Warung - 150rb')">Pilih Paket Ini</button></div></div><p style="margin-top:14px;font-size:13px;color:#64748b">* Kecepatan dapat bervariasi tergantung kondisi jaringan dan lokasi. Hubungi kami untuk cek ketersediaan di alamat Anda.</p></div>
+
+<div id="daftar" class="page"><h1>Alur Pendaftaran - 3 Langkah Mudah</h1><div class="card"><div class="step"><div class="num">1</div><div><b>Isi Form / Chat WA</b><br>Isi nama, alamat, dan pilih paket. Gratis, tanpa komitmen.</div></div><div class="step"><div class="num">2</div><div><b>Survei Lokasi Gratis</b><br>Tim kami cek jaringan di alamat Anda dan konfirmasi jadwal pasang.</div></div><div class="step"><div class="num">3</div><div><b>Pemasangan & Aktif</b><br>Teknisi datang, pasang, tes sampai internet jalan. Baru bayar.</div></div></div><div class="card" style="margin-top:16px"><h3>Daftar Cepat - Isi Form Ini</h3><input id="nama" placeholder="Nama Lengkap"><input id="alamat" placeholder="Alamat Lengkap (Kecamatan / Kelurahan)"><select id="paket"><option>Paket Pelajar - 100rb / 25 Mbps</option><option>Paket Keluarga - 110rb / 35 Mbps</option><option>Paket Kos / Warung - 150rb</option></select><button class="btn2" onclick="kirim()">Daftar via WhatsApp</button></div></div>
+
+<div id="kontak" class="page"><h1>Hubungi Kami</h1><div class="grid"><div class="card"><h3>Kantor & Layanan</h3><p>Kota Blitar, Jawa Timur<br>Senin - Minggu, 08.00 - 21.00 WIB<br>WA / Telp: 0838-4696-8884<br>Email: halo@gaccess-blitar.id</p><a onclick="show('kebijakan')" style="color:#0a7a2e">Lihat Kebijakan Privasi</a> | <a onclick="show('syarat')" style="color:#0a7a2e">Syarat dan Ketentuan</a></div><div class="card"><h3>Butuh Bantuan Cepat?</h3><p>Internet bermasalah? Langsung chat WA, teknisi kami siap bantu.</p><button class="btn2" onclick="window.open('https://wa.me/6283846968884?text=Halo%20G-Access,%20saya%20butuh%20bantuan')">Chat WhatsApp Sekarang</button></div></div></div>
+
+<div id="kebijakan" class="page"><h1>Kebijakan Privasi</h1><p style="margin-top:12px">1. Data yang Anda kirim via formulir hanya digunakan untuk keperluan pemasangan dan layanan.<br>2. Kami tidak membagikan data Anda ke pihak ketiga tanpa izin.<br>3. Anda berhak meminta penghapusan data dengan menghubungi kami.</p><button onclick="show('kontak')" style="margin-top:16px;padding:10px 16px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;cursor:pointer">Kembali</button></div>
+<div id="syarat" class="page"><h1>Syarat dan Ketentuan</h1><p style="margin-top:12px">1. Survei lokasi gratis, pemasangan dilakukan setelah survei disetujui.<br>2. Pembayaran bulanan dilakukan di awal periode.<br>3. Gangguan jaringan akan ditangani maksimal 1x24 jam setelah laporan.<br>4. Perangkat yang dipinjamkan wajib dikembalikan jika berhenti berlangganan.</p><button onclick="show('kontak')" style="margin-top:16px;padding:10px 16px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;cursor:pointer">Kembali</button></div>
+
+<a class="wa-float" href="https://wa.me/6283846968884?text=Halo%20G-Access%20Blitar,%20saya%20mau%20tanya%20paket%20internet"><span>Chat WA Kami</span>💬</a>
+
+<footer><b>G-ACCESS BLITAR</b> - Internet Stabil & Terjangkau<br><br><a onclick="show('profil')">Profil</a> - <a onclick="show('layanan')">Layanan</a> - <a onclick="show('harga')">Harga Paket</a> - <a onclick="show('kebijakan')">Kebijakan Privasi</a> - <a onclick="show('syarat')">Syarat dan Ketentuan</a><br><br>© 2026 G-Access Blitar. Seluruh hak cipta dilindungi.</footer>
+<script>
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav a').forEach(a=>a.classList.remove('active'));let m=document.getElementById('m-'+id);if(m)m.classList.add('active');window.scrollTo(0,0)}
+function daftar2(p){let n=prompt('Nama Anda:');if(n)window.open('https://wa.me/6283846968884?text='+encodeURIComponent('Halo G-Access Blitar, saya '+n+' mau daftar '+p))}
+function kirim(){let n=document.getElementById('nama').value,a=document.getElementById('alamat').value,p=document.getElementById('paket').value;window.open('https://wa.me/6283846968884?text='+encodeURIComponent('Halo G-Access Blitar, saya mau daftar. Nama: '+n+'. Alamat: '+a+'. Paket: '+p))}
+</script>
+</body>
+</html>
